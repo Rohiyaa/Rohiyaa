@@ -73,7 +73,6 @@
         <img src="./assets/icons/android.svg" width="44" height="44" alt="Android" title="Android" />
         <img src="./assets/icons/androidstudio.svg" width="44" height="44" alt="Android Studio" title="Android Studio" />
         <img src="./assets/icons/gradle.svg" width="44" height="44" alt="Gradle" title="Gradle" />
-        <img src="./assets/icons/kotlin.svg" width="44" height="44" alt="Kotlin" title="Kotlin" />
         <img src="./assets/icons/java.svg" width="44" height="44" alt="Java" title="Java" />
         <img src="./assets/icons/c.svg" width="44" height="44" alt="C" title="C" />
         <img src="./assets/icons/cplusplus.svg" width="44" height="44" alt="C++" title="C++" />
