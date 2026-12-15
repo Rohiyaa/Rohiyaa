@@ -1,58 +1,141 @@
 <h1 align="left">Hi 👋, I'm Rohit Singh</h1>
 
-###
+<p align="left">
+  <strong>Python Developer</strong> building backend APIs, workflow automation, data &amp; AI tools, and custom Linux/Android firmware.<br>
+  Ex-Deloitte • Infosys Springboard Scrum Master Intern
+</p>
 
-<p align="left">I’m a Python Developer with hands-on experience in backend development, Agile methodologies, and building real-world applications. Ex-Deloitte</p>
+<p align="left">
+  <a href="https://rohiyaa.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-rohiyaa.tech-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio rohiyaa.tech" />
+  </a>
+  <a href="https://github.com/rohiyaa" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-rohiyaa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub rohiyaa" />
+  </a>
+</p>
 
-###
+---
 
-<h2 align="left">About me</h2>
+## About Me
 
-###
+* 🌐 **Portfolio:** [rohiyaa.tech](https://rohiyaa.tech)
+* 💻 **Focus:** Python backend engineering (FastAPI, Django, DRF), automation, data pipelines, local AI workflows, and custom LineageOS ROM / embedded Linux tooling
+* ✨ Creating bugs since 2020 • 📍 Uttarakhand, India
 
-<p align="left">✨ Creating bugs since 2020<br>📍India</p>
+---
 
-###
+## Skill Cards
 
-<h2 align="left">I code with</h2>
+<table>
+  <thead>
+    <tr>
+      <th align="left">Domain</th>
+      <th align="left">Stack &amp; Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Backend &amp; APIs</strong></td>
+      <td>
+        <img src="./assets/icons/python.svg" width="44" height="44" alt="Python" title="Python" />
+        <img src="./assets/icons/django.svg" width="44" height="44" alt="Django" title="Django" />
+        <img src="./assets/icons/fastapi.svg" width="44" height="44" alt="FastAPI" title="FastAPI" />
+        <img src="./assets/icons/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" />
+        <img src="./assets/icons/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Frontend &amp; Web</strong></td>
+      <td>
+        <img src="./assets/icons/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
+        <img src="./assets/icons/react.svg" width="44" height="44" alt="React" title="React" />
+        <img src="./assets/icons/tailwindcss.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" />
+        <img src="./assets/icons/bootstrap.svg" width="44" height="44" alt="Bootstrap" title="Bootstrap" />
+        <img src="./assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5" />
+        <img src="./assets/icons/css3.svg" width="44" height="44" alt="CSS3" title="CSS3" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Automation &amp; DevOps</strong></td>
+      <td>
+        <img src="./assets/icons/linux.svg" width="44" height="44" alt="Linux" title="Linux" />
+        <img src="./assets/icons/docker.svg" width="44" height="44" alt="Docker" title="Docker" />
+        <img src="./assets/icons/git.svg" width="44" height="44" alt="Git" title="Git" />
+        <img src="./assets/icons/github.svg" width="44" height="44" alt="GitHub" title="GitHub" />
+        <img src="./assets/icons/bash.svg" width="44" height="44" alt="Bash" title="Bash" />
+        <img src="./assets/icons/vscode.svg" width="44" height="44" alt="VS Code" title="VS Code" />
+        <img src="./assets/icons/selenium.svg" width="44" height="44" alt="Selenium" title="Selenium" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Mobile &amp; Systems</strong></td>
+      <td>
+        <img src="./assets/icons/android.svg" width="44" height="44" alt="Android" title="Android" />
+        <img src="./assets/icons/androidstudio.svg" width="44" height="44" alt="Android Studio" title="Android Studio" />
+        <img src="./assets/icons/gradle.svg" width="44" height="44" alt="Gradle" title="Gradle" />
+        <img src="./assets/icons/kotlin.svg" width="44" height="44" alt="Kotlin" title="Kotlin" />
+        <img src="./assets/icons/java.svg" width="44" height="44" alt="Java" title="Java" />
+        <img src="./assets/icons/c.svg" width="44" height="44" alt="C" title="C" />
+        <img src="./assets/icons/cplusplus.svg" width="44" height="44" alt="C++" title="C++" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-###
+### Additional Tools &amp; Frameworks
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="40" alt="selenium logo"  />
+  <img src="./assets/icons/copilot.svg" width="38" height="38" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="./assets/icons/gemini.svg" width="38" height="38" alt="Google Gemini" title="Google Gemini" />
+  <img src="./assets/icons/antigravity.svg" width="38" height="38" alt="Google Antigravity" title="Google Antigravity" />
+  <img src="./assets/icons/colab.svg" width="38" height="38" alt="Google Colab" title="Google Colab" />
+  <img src="./assets/icons/claude-code.svg" width="38" height="38" alt="Claude Code" title="Claude Code" />
+  <img src="./assets/icons/ollama.svg" width="38" height="38" alt="Ollama" title="Ollama" />
+  <img src="./assets/icons/word.svg" width="38" height="38" alt="Microsoft Word" title="Microsoft Word" />
+  <img src="./assets/icons/excel.svg" width="38" height="38" alt="Microsoft Excel" title="Microsoft Excel" />
+  <img src="./assets/icons/powerpoint.svg" width="38" height="38" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
 </div>
 
-###
+---
 
-<img src="https://raw.githubusercontent.com/Rohiyaa/Rohiyaa/output/snake.svg" alt="Snake animation" />
+## Activity &amp; Telemetry
 
-###
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://www.linkedin.com/in/https://www.linkedin.com/in/rohiyaa/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.instagram.com/_singh.rohit_" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
-<a target="_blank" href="https://www.youtube.com/@road2geeks" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="youtube" /></a></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohiyaa&" alt="Rohiyaa" /></p></p>
+<p align="left">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rohiyaa&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph for rohiyaa" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=rohiyaa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats for rohiyaa" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohiyaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages for rohiyaa" />
+</p>
+
+---
+
+## Contribution Graph &amp; Streak
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/rohiyaa/rohiyaa/output/snake.svg" alt="Contribution snake animation" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohiyaa&theme=tokyonight&hide_border=true" alt="GitHub Streak for rohiyaa" />
+</p>
+
+---
+
+## ⚡️ Where to Find Me
+
+<p align="left">
+  <a target="_blank" href="https://rohiyaa.tech">
+    <img src="https://img.shields.io/badge/portfolio-rohiyaa.tech-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a target="_blank" href="https://www.linkedin.com/in/rohiyaa/">
+    <img src="https://img.shields.io/badge/linkedin-rohiyaa-0a77b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a target="_blank" href="https://www.instagram.com/_singh.rohit_/">
+    <img src="https://img.shields.io/badge/instagram-_singh.rohit_-F35369?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a target="_blank" href="https://www.youtube.com/@road2geeks">
+    <img src="https://img.shields.io/badge/youtube-@road2geeks-cc0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+</p>
