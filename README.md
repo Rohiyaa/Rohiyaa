@@ -48,11 +48,11 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/RohitSingh-04/RohitSingh-04/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/Rohiyaa/RohitSingh-04/output/snake.svg" alt="Snake animation" />
 
 ###
 <h2>⚡️ Where to find me</h2>
 <p><a target="_blank" href="https://www.linkedin.com/in/https://www.linkedin.com/in/rohiyaa/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
 <a target="_blank" href="https://www.instagram.com/_singh.rohit_" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
 <a target="_blank" href="https://www.youtube.com/@road2geeks" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="youtube" /></a></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=RohitSingh-04&" alt="RohitSingh-04" /></p></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohiyaa&" alt="Rohiyaa" /></p></p>
