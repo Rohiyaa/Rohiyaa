@@ -48,7 +48,7 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/Rohiyaa/RohitSingh-04/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/Rohiyaa/Rohiyaa/output/snake.svg" alt="Snake animation" />
 
 ###
 <h2>⚡️ Where to find me</h2>
