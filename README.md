@@ -24,7 +24,7 @@
 
 ---
 
-## Skill Cards
+## Skills
 
 <table>
   <thead>
@@ -90,6 +90,7 @@
   <img src="./assets/icons/colab.svg" width="38" height="38" alt="Google Colab" title="Google Colab" />
   <img src="./assets/icons/claude-code.svg" width="38" height="38" alt="Claude Code" title="Claude Code" />
   <img src="./assets/icons/ollama.svg" width="38" height="38" alt="Ollama" title="Ollama" />
+  <img src="./assets/icons/firmware.svg" width="38" height="38" alt="Android Firmware" title="Android Firmware" />
   <img src="./assets/icons/word.svg" width="38" height="38" alt="Microsoft Word" title="Microsoft Word" />
   <img src="./assets/icons/excel.svg" width="38" height="38" alt="Microsoft Excel" title="Microsoft Excel" />
   <img src="./assets/icons/powerpoint.svg" width="38" height="38" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
