@@ -1,30 +1,37 @@
-<h1 align="left">Hi 👋, I'm Rohit Singh</h1>
+# Rohit Singh
+
+<h3 align="left">I like building things that probably didn't need to exist — until they did.</h3>
 
 <p align="left">
-  <strong>Python Developer</strong> building backend APIs, workflow automation, data &amp; AI tools, and custom Linux/Android firmware.<br>
-  Ex-Deloitte • Infosys Springboard Scrum Master Intern
+  From backend systems and intelligent automation to local AI experiments and custom Android firmware, I enjoy exploring how things work and turning ideas into working software.
 </p>
 
 <p align="left">
   <a href="https://rohiyaa.tech" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-rohiyaa.tech-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio rohiyaa.tech" />
+    <img src="https://img.shields.io/badge/Explore%20My%20Work-rohiyaa.tech-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
   </a>
   <a href="https://github.com/rohiyaa" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-rohiyaa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub rohiyaa" />
+    <img src="https://img.shields.io/badge/Explore%20Repositories-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-## About Me
+## A little about what I do
 
-* 🌐 **Portfolio:** [rohiyaa.tech](https://rohiyaa.tech)
-* 💻 **Focus:** Python backend engineering (FastAPI, Django, DRF), automation, data pipelines, local AI workflows, and custom LineageOS ROM / embedded Linux tooling
-* ✨ Creating bugs since 2020 • 📍 Uttarakhand, India
+I'm interested in building software beyond just making applications work.
+
+- **Backend Engineering:** Python, Django, FastAPI, REST APIs and database-driven applications.
+- **Automation:** Eliminating repetitive work through Python scripts, integrations and intelligent workflows.
+- **Local AI:** Experimenting with Ollama, LLMs, AI agents and locally hosted developer tools.
+- **Systems Engineering:** Linux, Android internals, custom ROMs, firmware and device-level automation.
+- **Full-Stack Development:** Connecting frontend experiences with reliable backend systems.
+
+Currently exploring the intersection of AI, automation and systems engineering.
 
 ---
 
-## Skills
+## My Technology Stack
 
 <table>
   <thead>
@@ -81,7 +88,7 @@
   </tbody>
 </table>
 
-### Additional Tools &amp; Frameworks
+### Other Things I Experiment With
 
 <div align="left">
   <img src="./assets/icons/copilot.svg" width="38" height="38" alt="GitHub Copilot" title="GitHub Copilot" />
@@ -100,30 +107,30 @@
 
 ## Activity &amp; Telemetry
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rohiyaa&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph for rohiyaa" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rohiyaa&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph for rohiyaa" width="100%" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohiyaa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats for rohiyaa" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohiyaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages for rohiyaa" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rohiyaa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats for rohiyaa" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohiyaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages for rohiyaa" height="165" />
 </p>
 
 ---
 
 ## Contribution Graph &amp; Streak
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/rohiyaa/rohiyaa/output/snake.svg" alt="Contribution snake animation" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rohiyaa/rohiyaa/output/snake.svg" alt="Contribution snake animation" width="100%" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohiyaa&theme=tokyonight&hide_border=true" alt="GitHub Streak for rohiyaa" />
 </p>
 
 ---
 
-## ⚡️ Where to Find Me
+## Find Me Around the Internet
 
 <p align="left">
   <a target="_blank" href="https://rohiyaa.tech">
@@ -138,4 +145,8 @@
   <a target="_blank" href="https://www.youtube.com/@road2geeks">
     <img src="https://img.shields.io/badge/youtube-@road2geeks-cc0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
+</p>
+
+<p align="center">
+  <i>Still curious. Still building. Still figuring things out.</i>
 </p>
